@@ -1,0 +1,12 @@
+{
+  "name": "web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "echo 'ok'",
+    "lint": "echo 'ok'",
+    "build": "echo 'ok'"
+  }
+}
+
+

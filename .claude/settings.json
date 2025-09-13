@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {"type": "command", "command": "bash -lc 'pre-commit run --all-files || true'", "timeout": 300}
+        ]
+      }
+    ]
+  }
+}
+
+

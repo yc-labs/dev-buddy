@@ -1,0 +1,26 @@
+services:
+  api:
+    path: services/api
+    test:
+      unit: "pytest -q"
+      integration: "pytest -q -m integration"
+    lint: "ruff . && mypy ."
+    build: "pip install -e ."
+    language: python
+  web:
+    path: apps/web
+    test:
+      unit: "pnpm test -- --silent"
+      integration: "pnpm run test:integration -- --silent"
+    lint: "pnpm lint"
+    build: "pnpm build"
+    language: javascript
+  common:
+    path: packages/common
+    test:
+      unit: "pnpm -w test -- --silent"
+    lint: "pnpm -w lint"
+    build: "pnpm -w build"
+    language: javascript
+
+

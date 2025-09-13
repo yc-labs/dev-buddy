@@ -1,0 +1,14 @@
+fastmcp
+chromadb
+sentence-transformers
+langchain-text-splitters
+pyyaml
+requests
+rich
+fastapi
+uvicorn
+pytest
+ruff
+mypy
+
+
