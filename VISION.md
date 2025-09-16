@@ -10,5 +10,3 @@ Describe the north-star goal, scope boundaries, and invariants.
 ## Guardrails
 - No direct writes to `main` (worktrees + PRs only)
 - Tests & gates must pass before merge
-
-

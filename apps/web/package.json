@@ -4,9 +4,11 @@
   "private": true,
   "scripts": {
     "test": "echo 'ok'",
+    "test:integration": "echo 'ok'",
     "lint": "echo 'ok'",
     "build": "echo 'ok'"
   }
 }
+
 
 

@@ -61,7 +61,7 @@ class CodexCLI(BaseCLI):
 
 
 class ClaudeCLI(BaseCLI):
-    """Claude Code headless JSON. Docs: --output-format json, hooks, MCP.  :contentReference[oaicite:7]{index=7}"""
+    """Claude Code headless JSON. Docs: --output-format json, hooks, MCP."""
 
     name = "claude"
     base_cmd = ["claude", "-p"]
@@ -69,7 +69,7 @@ class ClaudeCLI(BaseCLI):
 
 
 class GeminiCLI(BaseCLI):
-    """Gemini CLI (open‑source, ReAct, MCP).  :contentReference[oaicite:8]{index=8}"""
+    """Gemini CLI (open‑source, ReAct, MCP)."""
 
     name = "gemini"
     base_cmd = ["gemini", "-p"]
@@ -77,10 +77,8 @@ class GeminiCLI(BaseCLI):
 
 
 class CursorCLI(BaseCLI):
-    """Cursor Agent headless/print + JSON.  :contentReference[oaicite:9]{index=9}"""
+    """Cursor Agent headless/print + JSON."""
 
     name = "cursor"
     base_cmd = ["cursor-agent", "-p", "--print"]
     json_args = ["--output-format", "json"]
-
-

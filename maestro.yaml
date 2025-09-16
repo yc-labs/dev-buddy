@@ -4,7 +4,7 @@ services:
     test:
       unit: "pytest -q"
       integration: "pytest -q -m integration"
-    lint: "ruff . && mypy ."
+    lint: "ruff check . && mypy ."
     build: "pip install -e ."
     language: python
   web:
@@ -18,9 +18,7 @@ services:
   common:
     path: packages/common
     test:
-      unit: "pnpm -w test -- --silent"
-    lint: "pnpm -w lint"
-    build: "pnpm -w build"
+      unit: "pnpm test -- --silent"
+    lint: "pnpm lint"
+    build: "pnpm build"
     language: javascript
-
-

@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: sample-api
+Version: 0.1.0
+Summary: Sample API service for MAESTRO++ gates
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi
+Requires-Dist: uvicorn
+
+# sample-api
+
+Minimal FastAPI service used to exercise lint/build/test gates.
+
+## Dev
+
+- Install: `pip install -e .`
+- Run tests: `pytest`

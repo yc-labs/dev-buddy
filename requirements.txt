@@ -10,5 +10,4 @@ uvicorn
 pytest
 ruff
 mypy
-
-
+numpy<2

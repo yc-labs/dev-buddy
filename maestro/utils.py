@@ -28,3 +28,4 @@ def get_last_commit_files(repo_dir: Path) -> List[Path]:
     return [repo_dir / Path(line.strip()) for line in p.stdout.splitlines() if line.strip()]
 
 
+
