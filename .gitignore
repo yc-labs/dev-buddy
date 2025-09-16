@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.DS_Store
+
+# Environments
+.venv/
+.env/
+
+# Node
+node_modules/
+
+# Build artifacts
+dist/
+build/
+
+# Worktrees & local indexes
+.worktrees/
+.maestro/
+
+# Generated plan
+plan.json
